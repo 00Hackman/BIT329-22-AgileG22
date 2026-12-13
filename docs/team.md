@@ -11,13 +11,17 @@ GitHub does not permit parentheses in repository names, so the registered team n
 | Bismark Valley | BC/ITS/24/264 | Developer — *role to confirm* | *to be confirmed* |
 | Emmanuel Tawiah | BC/ITS/24/242 | Developer — *role to confirm* | *to be confirmed* |
 | Emmanuella Adomah | BC/ITS/24/176 | Developer — *role to confirm* | *to be confirmed* |
-| Rose Amponsah Awuah | BC/ITS/24/031 | Developer — *role to confirm* | *to be confirmed* |
+| Rose Amponsah Awuah | BC/ITS/24/031 | Developer — *role to confirm* | [`Brainiegal`](https://github.com/Brainiegal) |
+
+Access: every member is added as a `write` collaborator on this repository, so each can push a
+branch and open a pull request. Invitations are sent from GitHub by email and must be accepted
+before the account appears under **People**.
 
 ## Open items before submission
 
 1. **Scrum Master is not yet appointed.** Part B requires a Product Owner, a Scrum Master and
    the remaining members as developers. One of the four developers must be named Scrum Master.
-2. **GitHub usernames are missing** for four members. Part B requires them in this file, and
+2. **GitHub usernames are missing** for three members. Part B requires them in this file, and
    Issue 5 of the marking scheme needs every member to appear in commits and reviews.
 3. **Contact numbers are deliberately excluded.** The register carries a phone number per
    member; this repository is public so the lecturer can review it, and publishing five personal
