@@ -26,7 +26,9 @@ inherited by every story that renders product data.
 | US-13 | As the team I want the build deployed to our ifnotus.space address so the lecturer can test it. | Static build output; loads over HTTPS; route refresh works or hash routing is used; no console errors on live; rollback steps documented in README. | Must | 8 |
 | US-14 | As the owner I want a print-friendly shortlist so I can tick items at the counter. | Shortlist prints without navigation; prices and total visible; ≤ 1 page at A4. | Won't (this release) | 5 |
 
-**Totals:** 14 stories · 66 points · Must 49 · Should 13 · Could 3 · Won't 5
+**Totals:** 14 stories · 71 points estimated · Must 52 · Should 11 · Could 3 · Won't 5 ·
+**66 points in release scope** (the 5-point US-14 is Won't for this release, so it is excluded from
+the forecast in `docs/release-forecast.md`).
 
 ## Planning-poker reasoning for the two largest estimates
 
@@ -68,3 +70,11 @@ who has broken a deploy before held 8 and carried the argument.
 - US-01 is a dependency for US-02, US-03, US-05, US-06, US-07, US-08 and US-09; it is scheduled first.
 - US-14 is explicitly out of scope for this release so the forecast reflects the real commitment, not the wish list.
 - No story exceeds 13; anything larger would be split before it enters a sprint.
+- **Splits recorded during forecasting** (see `docs/release-forecast.md`), done so no 13-point card
+  sits unsplittable on the critical path:
+  - US-08 → US-08a add/remove + count badge + reload survival (5), US-08b dedicated page + GHS total
+    (5), US-08c drawer (3).
+  - US-13 → US-13a first static deploy live over HTTPS (5), US-13b deep-link refresh + rollback
+    documentation (3). US-13a moved into Sprint 1 because Part C puts first deployment at hour 1–5.
+  - US-10 → US-10a 375 px and 768 px pass (3), US-10b 1366 px pass (2).
+  Point totals are unchanged by splitting; only the order value can land in changes.
