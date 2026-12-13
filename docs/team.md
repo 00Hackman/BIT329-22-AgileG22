@@ -1,0 +1,24 @@
+# Team — Group 22 · Agile G22
+
+**Course:** BIT329 Agile Methodologies
+**Repository naming rule (Part E):** `BIT329-<Group>-<TeamName>` → `BIT329-22-AgileG22`
+GitHub does not permit parentheses in repository names, so the registered team name
+"Agile G22 (PRODUCT OWNER)" is rendered as `AgileG22` here and in the repo slug.
+
+| Full name | Index number | Scrum role | GitHub username |
+|---|---|---|---|
+| Lord Hackman Asare Aboagye | BC/ITS/24/134 | Product Owner | `00Hackman` |
+| Bismark Valley | BC/ITS/24/264 | Developer — *role to confirm* | *to be confirmed* |
+| Emmanuel Tawiah | BC/ITS/24/242 | Developer — *role to confirm* | *to be confirmed* |
+| Emmanuella Adomah | BC/ITS/24/176 | Developer — *role to confirm* | *to be confirmed* |
+| Rose Amponsah Awuah | BC/ITS/24/031 | Developer — *role to confirm* | *to be confirmed* |
+
+## Open items before submission
+
+1. **Scrum Master is not yet appointed.** Part B requires a Product Owner, a Scrum Master and
+   the remaining members as developers. One of the four developers must be named Scrum Master.
+2. **GitHub usernames are missing** for four members. Part B requires them in this file, and
+   Issue 5 of the marking scheme needs every member to appear in commits and reviews.
+3. **Contact numbers are deliberately excluded.** The register carries a phone number per
+   member; this repository is public so the lecturer can review it, and publishing five personal
+   numbers for a coursework artefact is unnecessary. Keep them in the private team channel.
