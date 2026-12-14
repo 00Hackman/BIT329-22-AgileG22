@@ -26,6 +26,12 @@ Rose accepted her invitation on 13 December 2026 and has taken **US-01 Product d
 (issue #9) as her first card. US-01 is the dependency for seven other stories, so it was assigned
 before any build card, and the board shows it In Progress with a Start Date as the charter requires.
 
+Ahinful (`root-YB`, BC/ITS/24/264) accepted on 14 December 2026 and took **US-10 Mobile-first
+responsive shell** (issue #18). US-10 was chosen because it is a Must story in Sprint 1 and its
+deliverable is layout rather than data, so it proceeds in parallel with US-01 instead of blocking on
+it. US-12 was considered and rejected: it is a Could story scheduled for Sprint 2, so assigning it
+now would contradict the release forecast.
+
 ## Open items before submission
 
 1. **Scrum Master confirmation outstanding.** Part B requires a Product Owner, a Scrum Master and
