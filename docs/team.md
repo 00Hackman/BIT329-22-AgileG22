@@ -19,8 +19,9 @@ before the account appears under **People**.
 
 Each handle is tied to its owner by the index number that account publishes: `root-YB` created
 `bit329-BC-ITS-24-264` for Assignment 1, which is the repository BC/ITS/24/264 requires, so the
-account belongs to that member. The surname on the class register for 24/264 differs from the name
-this member uses; the register reading is treated as the error and the member's own name is used here.
+account belongs to that member. The name carried on the class register for 24/264 does not match the
+name that member is known by, and the two have not been reconciled; the index number is the field the
+lecturer can verify, so it is recorded with certainty and the full name is marked pending.
 
 Rose accepted her invitation on 13 December 2026 and has taken **US-01 Product data source**
 (issue #9) as her first card. US-01 is the dependency for seven other stories, so it was assigned
