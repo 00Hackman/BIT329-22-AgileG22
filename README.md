@@ -8,13 +8,15 @@ Takoradi Marine & Safety Supplies product catalogue — Scrum take-home practica
 |---|---|---|---|
 | Lord Hackman Asare Aboagye | BC/ITS/24/134 | Product Owner | [`00Hackman`](https://github.com/00Hackman) |
 | Ahinful *(full name to confirm)* | BC/ITS/24/264 | Developer | [`root-YB`](https://github.com/root-YB) |
-| Emmanuel Tawiah | BC/ITS/24/242 | Developer *(to confirm)* | *to confirm* |
+| Emmanuel Tawiah | BC/ITS/24/242 | Developer | [`Tawia-Commit`](https://github.com/Tawia-Commit) *(invite pending)* |
 | Emmanuella Adomah | BC/ITS/24/176 | Developer *(to confirm)* | *to confirm* |
 | Rose Amponsah Awuah | BC/ITS/24/031 | Team leader · proposed Scrum Master | [`Brainiegal`](https://github.com/Brainiegal) |
 
-Three of five members are connected to this repository as `write` collaborators. Two have accepted
-and are holding cards: **BC/ITS/24/264** on [US-10](https://github.com/00Hackman/BIT329-22-AgileG22/issues/18)
-and **BC/ITS/24/031** on [US-01](https://github.com/00Hackman/BIT329-22-AgileG22/issues/9).
+Four of five GitHub handles are known. Three members are connected to this repository as `write`
+collaborators; two of them accepted and are holding cards — **BC/ITS/24/264** on
+[US-10](https://github.com/00Hackman/BIT329-22-AgileG22/issues/18) and **BC/ITS/24/031** on
+[US-01](https://github.com/00Hackman/BIT329-22-AgileG22/issues/9). BC/ITS/24/242 was invited on
+18 December and has not yet accepted, so he holds no card until he does.
 
 Full detail in [docs/team.md](docs/team.md). **A Scrum Master has not yet been confirmed** — Rose
 Amponsah Awuah leads the group and is the proposed holder of the role, pending the other members.
@@ -67,8 +69,9 @@ The product table is taken verbatim from the supplied brief
 Per Part F of the brief, this section is the required acknowledgement.
 
 - **AI assistance was used** to draft the product backlog structure, the user-story wording and
-  the acceptance criteria in `docs/product-backlog.md`, and to prepare the flow-metrics
-  calculations and this README.
+  the acceptance criteria in `docs/product-backlog.md`, to prepare the flow-metrics
+  calculations, and to write up this README and the roster in `docs/team.md`. The collaborator
+  invitations themselves are real GitHub actions recorded as they happened.
 - The Product Owner reviewed and edited that output. **Story-point values and the poker reasoning
   must be confirmed by the team** before they are presented as the team's own estimation, because
   the brief awards zero for AI-generated work the submitter cannot explain.
@@ -76,8 +79,9 @@ Per Part F of the brief, this section is the required acknowledgement.
 
 ## Known issues
 
-1. Scrum Master proposed but unconfirmed; two GitHub usernames still outstanding, and the register
-   name for BC/ITS/24/264 has not been reconciled with the name that member uses.
+1. Scrum Master proposed but unconfirmed; BC/ITS/24/176 has not supplied a GitHub handle and
+   BC/ITS/24/242 has not yet accepted his invitation, and the register name for BC/ITS/24/264
+   has not been reconciled with the name that member uses.
 2. Flow metrics in Assignment 2 are measured over a compressed window on planning work, not a
    full week of build work. This is stated explicitly in the analysis rather than hidden.
 3. No product code exists yet, so no pull-request or review evidence exists yet.
