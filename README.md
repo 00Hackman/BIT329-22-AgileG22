@@ -8,7 +8,7 @@ Takoradi Marine & Safety Supplies product catalogue — Scrum take-home practica
 |---|---|---|---|
 | Lord Hackman Asare Aboagye | BC/ITS/24/134 | Product Owner | [`00Hackman`](https://github.com/00Hackman) |
 | Ahinful *(full name to confirm)* | BC/ITS/24/264 | Developer | [`root-YB`](https://github.com/root-YB) |
-| Emmanuel Tawiah | BC/ITS/24/242 | Developer | [`Tawia-Commit`](https://github.com/Tawia-Commit) *(invite pending)* |
+| Emmanuel Tawiah | BC/ITS/24/242 | Developer | [`Tawia-Commit`](https://github.com/Tawia-Commit) |
 | Emmanuella Adomah | BC/ITS/24/176 | Developer *(to confirm)* | *to confirm* |
 | Rose Amponsah Awuah | BC/ITS/24/031 | Team leader · proposed Scrum Master | [`Brainiegal`](https://github.com/Brainiegal) |
 
