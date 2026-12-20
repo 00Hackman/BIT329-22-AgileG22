@@ -79,13 +79,10 @@ Per Part F of the brief, this section is the required acknowledgement.
 
 ## Known issues
 
-1. Scrum Master proposed but unconfirmed; BC/ITS/24/176 has not supplied a Github
-   handle, and the register name for BC/ITS/24/264 has not been reconciled with
-   the name that uses.
+1.Scrum Master proposed but unconfirmed; BC/ITS/24/176 has not supplied a GitHub handle, and the register name for BC/ITS/24/264 has not been reconciled with the name that member uses.
 
-2. BC/ITS/24/242 (Tawia-Commit) has accepted the collaborator
-   invitation and has write access.
-   
-3. Flow metrics in Assignment 2 are measured over a compressed window on planning work, not a
-   full week of build work. This is stated explicitly in the analysis rather than hidden.
-4. No product code exists yet, so no pull-request or review evidence exists yet.
+2.BC/ITS/24/242 (Tawia-Commit) has accepted the collaborator invitation and has write access.
+
+3.Flow metrics in Assignment 2 are measured over a compressed window on planning work, not a full week of build work. This is stated explicitly in the analysis rather than hidden.
+
+4.No product code exists yet, so no pull-request or review evidence exists yet.
