@@ -78,6 +78,7 @@ Per Part F of the brief, this section is the required acknowledgement.
 - No third-party libraries, images or code snippets have been used so far.
 
 ## Known issues
+
 1. Scrum Master proposed but unconfirmed; BC/ITS/24/176 has not supplied a Github
    handle, and the register name for BC/ITS/24/264 has not been reconciled with
    the name that uses.
