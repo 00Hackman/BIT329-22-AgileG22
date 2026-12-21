@@ -1,0 +1,16 @@
+[
+  {
+    "code": "PASTE-CODE-1",
+    "name": "PASTE NAME 1",
+    "category": "Safety",
+    "price": 0.00,
+    "description": "PASTE DESCRIPTION 1"
+  },
+  {
+    "code": "PASTE-CODE-2",
+    "name": "PASTE NAME 2",
+    "category": "Pumps",
+    "price": 0.00,
+    "description": "PASTE DESCRIPTION 2"
+  }
+]
