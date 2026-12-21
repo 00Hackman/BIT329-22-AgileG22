@@ -1,7 +1,7 @@
 # Product Backlog — Takoradi Marine & Safety Supplies
 
 **Group:** 22 · **Course:** BIT329 Agile Methodologies
-**Product Owner:** Asare Aboagye Lord Hackman (BC/ITS/24/134, `00Hackman`)
+**Product Owner:** Lord Hackman Asare Aboagye (BC/ITS/24/134, `00Hackman`)
 **Estimation:** planning poker, Fibonacci (1, 2, 3, 5, 8, 13)
 **Case:** static product catalogue, no database server, no online payment; shortlist shown at the counter.
 
@@ -9,7 +9,7 @@ All 12 products from the supplied catalogue (`MS-101`…`MS-112`) must appear wi
 code, name, category, price and description. That constraint is written into US-01 and is
 inherited by every story that renders product data.
 
-| ID | User story | Acceptance criteria (abridged) | Priority | Points |
+| ID | User story | Acceptance criteria | Priority | Points |
 |---|---|---|---|---|
 | US-01 | As a developer I want the 12 supplied products in one data source so every page renders identical figures. | 12 records; fields `code, name, category, price, description`; prices to 2 dp in GHS; 5 categories (Safety, Pumps, Ropes, Deck Fittings, Electrical); no field altered from the brief. | Must | 3 |
 | US-02 | As a customer I want to browse the whole range in a grid so I can see what the shop has before travelling. | All 12 cards render name, code, category, price; 1 column at 375 px, 2–3 at 768 px, 3–4 at 1366 px; no horizontal scroll. | Must | 5 |
@@ -41,7 +41,7 @@ thinking if the shape changes.
 
 It is also the only story with four surfaces at once — the add/remove control on each of 12
 cards, the same control on the detail view, a count badge in the header, and a dedicated page
-or drawer — and all four must agree at all times. That is the reason it scored higher than the
+and drawer — and all four must agree at all times. That is the reason it scored higher than the
 catalogue grid (5) even though the grid renders more content: the grid is stateless and each
 card is the same component, whereas US-08 needs a shared store and subscription model.
 
