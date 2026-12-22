@@ -13,10 +13,11 @@ Takoradi Marine & Safety Supplies product catalogue — Scrum take-home practica
 | Rose Amponsah Awuah | BC/ITS/24/031 | Team leader · proposed Scrum Master | [`Brainiegal`](https://github.com/Brainiegal) |
 
 Four of five GitHub handles are known. Three members are connected to this repository as `write`
-collaborators; two of them accepted and are holding cards — **BC/ITS/24/264** on
-[US-10](https://github.com/00Hackman/BIT329-22-AgileG22/issues/18) and **BC/ITS/24/031** on
-[US-01](https://github.com/00Hackman/BIT329-22-AgileG22/issues/9). BC/ITS/24/242 was invited on
-18 December and has not yet accepted, so he holds no card until he does.
+collaborators and have accepted: **BC/ITS/24/264** on
+[US-10](https://github.com/00Hackman/BIT329-22-AgileG22/issues/18), **BC/ITS/24/031** on
+[US-01](https://github.com/00Hackman/BIT329-22-AgileG22/issues/9), and **BC/ITS/24/242**
+(`Tawia-Commit`), who has accepted and has write access. BC/ITS/24/176 has not yet supplied a
+GitHub handle.
 
 Full detail in [docs/team.md](docs/team.md). **A Scrum Master has not yet been confirmed** — Rose
 Amponsah Awuah leads the group and is the proposed holder of the role, pending the other members.
@@ -79,10 +80,7 @@ Per Part F of the brief, this section is the required acknowledgement.
 
 ## Known issues
 
-1.Scrum Master proposed but unconfirmed; BC/ITS/24/176 has not supplied a GitHub handle, and the register name for BC/ITS/24/264 has not been reconciled with the name that member uses.
-
-2.BC/ITS/24/242 (Tawia-Commit) has accepted the collaborator invitation and has write access.
-
-3.Flow metrics in Assignment 2 are measured over a compressed window on planning work, not a full week of build work. This is stated explicitly in the analysis rather than hidden.
-
-4.No product code exists yet, so no pull-request or review evidence exists yet.
+1. Scrum Master proposed but unconfirmed; BC/ITS/24/176 has not supplied a GitHub handle, and the register name for BC/ITS/24/264 has not been reconciled with the name that member uses.
+2. BC/ITS/24/242 (`Tawia-Commit`) has accepted the collaborator invitation and has write access.
+3. Flow metrics in Assignment 2 are measured over a compressed window on planning work, not a full week of build work. This is stated explicitly in the analysis rather than hidden.
+4. No product code exists yet, so no pull-request or review evidence exists yet.
