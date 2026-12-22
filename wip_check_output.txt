@@ -1,0 +1,8 @@
+cards on board: 22
+  Todo         12
+  In Progress  1
+  Done         9
+WIP limit: 1 per person x 5 members = 5
+In Progress by assignee:
+  <unassigned> 1
+OK: 1 In Progress, 4 slot(s) free
