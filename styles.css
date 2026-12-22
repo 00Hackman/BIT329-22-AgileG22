@@ -1,0 +1,360 @@
+
+/* =========================================
+   1. GLOBAL RESET AND BASE STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fa;
+    color: #1f2937;
+    line-height: 1.6;
+
+    /* Prevent accidental horizontal scrolling */
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+.site-header {
+    width: 100%;
+    background-color: #0b1f33;
+    color: #ffffff;
+    padding: 12px 0;
+}
+
+.header-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.site-logo {
+    display: flex;
+    flex-direction: column;
+
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    overflow-wrap: anywhere;
+}
+
+.site-logo span {
+    font-size: 13px;
+    font-weight: 400;
+    color: #cbd5e1;
+}
+
+.main-navigation {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 44px;
+    min-width: 44px;
+
+    padding: 8px 16px;
+
+    border-radius: 6px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    background-color: #1e3a56;
+}
+
+.nav-link:focus-visible {
+    outline: 3px solid #fbbf24;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   3. CATALOGUE INTRODUCTION
+========================================= */
+
+.catalogue-intro {
+    padding: 36px 0;
+    background-color: #e8eef5;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.catalogue-intro h1 {
+    font-size: 28px;
+    line-height: 1.25;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.intro-description {
+    max-width: 600px;
+    color: #475569;
+    font-size: 15px;
+}
+
+
+/* =========================================
+   4. CATALOGUE SECTION
+========================================= */
+
+.catalogue-section {
+    padding: 32px 0 48px;
+}
+
+.section-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.section-heading h2 {
+    font-size: 23px;
+    line-height: 1.3;
+}
+
+.section-heading p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   5. PRODUCT GRID
+========================================= */
+
+.product-grid {
+    display: grid;
+
+    /* Mobile: one column */
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 20px;
+    width: 100%;
+}
+
+.product-card {
+    width: 100%;
+    min-width: 0;
+
+    background-color: #ffffff;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.product-placeholder {
+    width: 100%;
+    min-height: 150px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #e2e8f0;
+    color: #64748b;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+
+    padding: 16px;
+}
+
+.product-information {
+    padding: 18px;
+
+    min-width: 0;
+}
+
+.product-category {
+    font-size: 12px;
+    font-weight: 700;
+    color: #2563eb;
+
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.product-information h3 {
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+
+    overflow-wrap: anywhere;
+}
+
+.product-code {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 12px;
+
+    overflow-wrap: anywhere;
+}
+
+.product-description {
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 16px;
+
+    overflow-wrap: anywhere;
+}
+
+.product-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0b1f33;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   6. FOOTER
+========================================= */
+
+.site-footer {
+    background-color: #0b1f33;
+    color: #cbd5e1;
+
+    padding: 24px 0;
+
+    text-align: center;
+    font-size: 13px;
+}
+
+.site-footer p {
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   7. TABLET BREAKPOINT
+   Minimum width: 768px
+========================================= */
+
+@media screen and (min-width: 768px) {
+
+    .header-container {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .catalogue-intro {
+        padding: 52px 0;
+    }
+
+    .catalogue-intro h1 {
+        font-size: 36px;
+    }
+
+    .intro-description {
+        font-size: 16px;
+    }
+
+    .catalogue-section {
+        padding: 40px 0 60px;
+    }
+
+    .section-heading {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    /* Tablet: two columns */
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+}
+
+
+/* =========================================
+   8. DESKTOP BREAKPOINT
+   Minimum width: 1366px
+========================================= */
+
+@media screen and (min-width: 1366px) {
+
+    .container,
+    .header-container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .catalogue-intro {
+        padding: 64px 0;
+    }
+
+    .catalogue-intro h1 {
+        font-size: 42px;
+    }
+
+    .catalogue-section {
+        padding-top: 48px;
+    }
+
+    /* Desktop: four columns */
+    .product-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+}
