@@ -10,7 +10,7 @@ GitHub does not permit parentheses in repository names, so the registered team n
 | Lord Hackman Asare Aboagye | BC/ITS/24/134 | Product Owner | `00Hackman` |
 | Ahinful — *full name to confirm* | BC/ITS/24/264 | Developer — *role to confirm* | [`root-YB`](https://github.com/root-YB) |
 | Emmanuel Tawiah | BC/ITS/24/242 | Developer — *role to confirm* | [`Tawia-Commit`](https://github.com/Tawia-Commit) |
-| Emmanuella Adomah | BC/ITS/24/176 | Developer — *role to confirm* | [`Nuellarh-dev`](https://github.com/Nuellarh-dev) *(invited 23 Dec, awaiting acceptance)* |
+| Emmanuella Adomah | BC/ITS/24/176 | Developer — *role to confirm* | [`Nuellarh-dev`](https://github.com/Nuellarh-dev) |
 | Rose Amponsah Awuah | BC/ITS/24/031 | Team leader — proposed Scrum Master | [`Brainiegal`](https://github.com/Brainiegal) |
 
 Access: every member is added as a `write` collaborator on this repository, so each can push a
@@ -45,21 +45,22 @@ Emmanuel Tawiah (`Tawia-Commit`, BC/ITS/24/242) was invited on 18 December 2026 
 accepted his `write` collaborator invitation. He is assigned **US-03 Product detail view**
 (issue #11, `Todo`).
 
-Emmanuella Adomah (`Nuellarh-dev`, BC/ITS/24/176) was invited as a `write` collaborator on
-23 December 2026 (UTC). The invitation is open — GitHub has emailed her the accept link, and she can
-also reach it at <https://github.com/00Hackman/BIT329-22-AgileG22/invitations>. No card is assigned
-until the invite is accepted, so the board does not show an owner who cannot push.
+Emmanuella Adomah (`Nuellarh-dev`, BC/ITS/24/176) was invited on 23 December 2026 (UTC) and
+accepted her `write` collaborator invitation the same day. She is assigned **US-13 Static build
+and live deployment to ifnotus.space** (issue #21, `Todo`), scoped to **US-13a** (5 pts, Must:
+first static deployment live over HTTPS) for Sprint 1 per `docs/sprint-1-plan.md`, while **US-13b**
+(3 pts: deep-link refresh + verified rollback docs) remains in Sprint 2. US-13a does not block on
+US-02 or US-03 because `data/products.json`, `index.html` and `styles.css` are already on `main`.
 
 ## Open items before submission
 
 1. **Scrum Master confirmation outstanding.** Part B requires a Product Owner, a Scrum Master and
    the remaining members as developers. Rose Amponsah Awuah leads the group and is the proposed
    Scrum Master; the role is not final until the other members confirm.
-2. **GitHub connectivity is nearly complete.** All five handles are verified and recorded; four of
-   five members (`00Hackman`, `Brainiegal`, `root-YB`, `Tawia-Commit`) have active `write` access.
-   Only `Nuellarh-dev` (BC/ITS/24/176) still has to accept her invitation. Part B requires the
-   usernames in this file, and Issue 5 of the marking scheme needs every member to appear in
-   commits and reviews.
+2. **GitHub connectivity is complete.** All five handles are verified and recorded, and all five
+   members (`00Hackman`, `Brainiegal`, `root-YB`, `Tawia-Commit`, `Nuellarh-dev`) have active
+   `write` access and assigned work. Issue 5 of the marking scheme still requires every member to
+   appear in commits and reviews before final submission.
 3. **Contact numbers are deliberately excluded.** The register carries a phone number per
    member; this repository is public so the lecturer can review it, and publishing five personal
    numbers for a coursework artefact is unnecessary. Keep them in the private team channel.

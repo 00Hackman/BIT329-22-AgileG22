@@ -9,20 +9,20 @@ Takoradi Marine & Safety Supplies product catalogue — Scrum take-home practica
 | Lord Hackman Asare Aboagye | BC/ITS/24/134 | Product Owner | [`00Hackman`](https://github.com/00Hackman) |
 | Ahinful *(full name to confirm)* | BC/ITS/24/264 | Developer | [`root-YB`](https://github.com/root-YB) |
 | Emmanuel Tawiah | BC/ITS/24/242 | Developer | [`Tawia-Commit`](https://github.com/Tawia-Commit) |
-| Emmanuella Adomah | BC/ITS/24/176 | Developer *(to confirm)* | [`Nuellarh-dev`](https://github.com/Nuellarh-dev) *(invite pending)* |
+| Emmanuella Adomah | BC/ITS/24/176 | Developer *(to confirm)* | [`Nuellarh-dev`](https://github.com/Nuellarh-dev) |
 | Rose Amponsah Awuah | BC/ITS/24/031 | Team leader · proposed Scrum Master | [`Brainiegal`](https://github.com/Brainiegal) |
 
-All five GitHub handles are known and verified. Three invited members have accepted `write`
-collaborator access alongside the Product Owner (four of five active): **BC/ITS/24/031** completed
+All five GitHub handles are known, verified and connected — all five members have active `write`
+access: **BC/ITS/24/031** completed
 [US-01](https://github.com/00Hackman/BIT329-22-AgileG22/issues/9) via
 [PR #24](https://github.com/00Hackman/BIT329-22-AgileG22/pull/24) and is now assigned
 [US-02](https://github.com/00Hackman/BIT329-22-AgileG22/issues/10) (`Todo`); **BC/ITS/24/264** merged
 [PR #23](https://github.com/00Hackman/BIT329-22-AgileG22/pull/23) and remains on
-[US-10](https://github.com/00Hackman/BIT329-22-AgileG22/issues/18) (`In Progress`); and
-**BC/ITS/24/242** (`Tawia-Commit`) accepted and is assigned
-[US-03](https://github.com/00Hackman/BIT329-22-AgileG22/issues/11) (`Todo`). **BC/ITS/24/176**
-(`Nuellarh-dev`) was invited on 23 December 2026 (UTC) and has not yet accepted, so she holds no
-card until she does.
+[US-10](https://github.com/00Hackman/BIT329-22-AgileG22/issues/18) (`In Progress`);
+**BC/ITS/24/242** (`Tawia-Commit`) is assigned
+[US-03](https://github.com/00Hackman/BIT329-22-AgileG22/issues/11) (`Todo`); and **BC/ITS/24/176**
+(`Nuellarh-dev`) accepted on 23 December 2026 (UTC) and is assigned
+[US-13 / US-13a](https://github.com/00Hackman/BIT329-22-AgileG22/issues/21) (`Todo`).
 
 Full detail in [docs/team.md](docs/team.md). **A Scrum Master has not yet been confirmed** — Rose
 Amponsah Awuah leads the group and is the proposed holder of the role, pending the other members.
@@ -89,6 +89,6 @@ Per Part F of the brief, this section is the required acknowledgement.
 
 ## Known issues
 
-1. Scrum Master proposed but unconfirmed; BC/ITS/24/176 (`Nuellarh-dev`) has been invited but has not yet accepted, and the register name for BC/ITS/24/264 has not been reconciled with the name that member uses.
+1. Scrum Master proposed but unconfirmed; the register name for BC/ITS/24/264 has not been reconciled with the name that member uses.
 2. Flow metrics in Assignment 2 are measured over a compressed window on planning work, not a full week of build work. This is stated explicitly in the analysis rather than hidden.
 3. Catalogue build is in progress (`data/products.json`, `index.html` and `styles.css` are merged via PR #24 and PR #23), but the interactive catalogue features, full sprint completion, `v1.0` tag and ifnotus.space deployment are still outstanding.
