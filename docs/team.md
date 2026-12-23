@@ -9,8 +9,8 @@ GitHub does not permit parentheses in repository names, so the registered team n
 |---|---|---|---|
 | Lord Hackman Asare Aboagye | BC/ITS/24/134 | Product Owner | `00Hackman` |
 | Ahinful — *full name to confirm* | BC/ITS/24/264 | Developer — *role to confirm* | [`root-YB`](https://github.com/root-YB) |
-| Emmanuel Tawiah | BC/ITS/24/242 | Developer — *role to confirm* | [`Tawia-Commit`](https://github.com/Tawia-Commit) *(invited 18 Dec, awaiting acceptance)* |
-| Emmanuella Adomah | BC/ITS/24/176 | Developer — *role to confirm* | *to be confirmed* |
+| Emmanuel Tawiah | BC/ITS/24/242 | Developer — *role to confirm* | [`Tawia-Commit`](https://github.com/Tawia-Commit) |
+| Emmanuella Adomah | BC/ITS/24/176 | Developer — *role to confirm* | [`Nuellarh-dev`](https://github.com/Nuellarh-dev) *(invited 23 Dec, awaiting acceptance)* |
 | Rose Amponsah Awuah | BC/ITS/24/031 | Team leader — proposed Scrum Master | [`Brainiegal`](https://github.com/Brainiegal) |
 
 Access: every member is added as a `write` collaborator on this repository, so each can push a
@@ -25,31 +25,41 @@ lecturer can verify, so it is recorded with certainty and the full name is marke
 `Tawia-Commit` carries the same proof for 24/242 — that account owns `bit329-BC-ITS-24-242`, whose
 `index.html` states "Emmanuel Tawiah / BC-ITS-24-242 / Information Technology (Software)", which
 matches the register line for that index exactly.
+`Nuellarh-dev` carries the same proof for 24/176 — that account owns `bit329-bc-its-24-176`, whose
+`index.html` states "Name: Emmanuella Adomah / Index Number: BC/ITS/24/176 / Programme: Computer
+science (IT)", matching the register line for that index exactly.
 
-Rose accepted her invitation on 13 December 2026 and has taken **US-01 Product data source**
-(issue #9) as her first card. US-01 is the dependency for seven other stories, so it was assigned
-before any build card, and the board shows it In Progress with a Start Date as the charter requires.
+Rose accepted her invitation on 13 December 2026 and took **US-01 Product data source** (issue #9)
+as her first card, since it is the dependency for seven other stories. PR #24 merged `data/products.json`
+and `data/README.md` on 22 December 2026, closing issue #9 and moving US-01 to Done. She is now
+assigned **US-02 Catalogue grid showing all 12 products** (issue #10, `Todo`).
 
 Ahinful (`root-YB`, BC/ITS/24/264) accepted on 14 December 2026 and took **US-10 Mobile-first
 responsive shell** (issue #18). US-10 was chosen because it is a Must story in Sprint 1 and its
 deliverable is layout rather than data, so it proceeds in parallel with US-01 instead of blocking on
 it. US-12 was considered and rejected: it is a Could story scheduled for Sprint 2, so assigning it
-now would contradict the release forecast.
+now would contradict the release forecast. PR #23 merged `index.html` and `styles.css` on
+22 December 2026; issue #18 remains open and `In Progress` on the board.
 
-Emmanuel Tawiah (`Tawia-Commit`, BC/ITS/24/242) was invited as a `write` collaborator on
-18 December 2026. The invitation is open — GitHub has emailed him the accept link, and he can also
-reach it at <https://github.com/00Hackman/BIT329-22-AgileG22/invitations>. No card is assigned until
-the invite is accepted, so the board does not show an owner who cannot push.
+Emmanuel Tawiah (`Tawia-Commit`, BC/ITS/24/242) was invited on 18 December 2026 and has since
+accepted his `write` collaborator invitation. He is assigned **US-03 Product detail view**
+(issue #11, `Todo`).
+
+Emmanuella Adomah (`Nuellarh-dev`, BC/ITS/24/176) was invited as a `write` collaborator on
+23 December 2026 (UTC). The invitation is open — GitHub has emailed her the accept link, and she can
+also reach it at <https://github.com/00Hackman/BIT329-22-AgileG22/invitations>. No card is assigned
+until the invite is accepted, so the board does not show an owner who cannot push.
 
 ## Open items before submission
 
 1. **Scrum Master confirmation outstanding.** Part B requires a Product Owner, a Scrum Master and
    the remaining members as developers. Rose Amponsah Awuah leads the group and is the proposed
-   Scrum Master; the role is not final until the other three members confirm.
-2. **GitHub connectivity is incomplete.** Four of five handles are known; `Emmanuella Adomah`
-   (BC/ITS/24/176) has not yet supplied hers, and `Tawia-Commit` still has to accept his
-   invitation. Part B requires the usernames in this file, and Issue 5 of the marking scheme
-   needs every member to appear in commits and reviews.
+   Scrum Master; the role is not final until the other members confirm.
+2. **GitHub connectivity is nearly complete.** All five handles are verified and recorded; four of
+   five members (`00Hackman`, `Brainiegal`, `root-YB`, `Tawia-Commit`) have active `write` access.
+   Only `Nuellarh-dev` (BC/ITS/24/176) still has to accept her invitation. Part B requires the
+   usernames in this file, and Issue 5 of the marking scheme needs every member to appear in
+   commits and reviews.
 3. **Contact numbers are deliberately excluded.** The register carries a phone number per
    member; this repository is public so the lecturer can review it, and publishing five personal
    numbers for a coursework artefact is unnecessary. Keep them in the private team channel.

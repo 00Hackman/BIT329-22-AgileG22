@@ -9,15 +9,20 @@ Takoradi Marine & Safety Supplies product catalogue — Scrum take-home practica
 | Lord Hackman Asare Aboagye | BC/ITS/24/134 | Product Owner | [`00Hackman`](https://github.com/00Hackman) |
 | Ahinful *(full name to confirm)* | BC/ITS/24/264 | Developer | [`root-YB`](https://github.com/root-YB) |
 | Emmanuel Tawiah | BC/ITS/24/242 | Developer | [`Tawia-Commit`](https://github.com/Tawia-Commit) |
-| Emmanuella Adomah | BC/ITS/24/176 | Developer *(to confirm)* | *to confirm* |
+| Emmanuella Adomah | BC/ITS/24/176 | Developer *(to confirm)* | [`Nuellarh-dev`](https://github.com/Nuellarh-dev) *(invite pending)* |
 | Rose Amponsah Awuah | BC/ITS/24/031 | Team leader · proposed Scrum Master | [`Brainiegal`](https://github.com/Brainiegal) |
 
-Four of five GitHub handles are known. Three members are connected to this repository as `write`
-collaborators and have accepted: **BC/ITS/24/264** on
-[US-10](https://github.com/00Hackman/BIT329-22-AgileG22/issues/18), **BC/ITS/24/031** on
-[US-01](https://github.com/00Hackman/BIT329-22-AgileG22/issues/9), and **BC/ITS/24/242**
-(`Tawia-Commit`), who has accepted and has write access. BC/ITS/24/176 has not yet supplied a
-GitHub handle.
+All five GitHub handles are known and verified. Three invited members have accepted `write`
+collaborator access alongside the Product Owner (four of five active): **BC/ITS/24/031** completed
+[US-01](https://github.com/00Hackman/BIT329-22-AgileG22/issues/9) via
+[PR #24](https://github.com/00Hackman/BIT329-22-AgileG22/pull/24) and is now assigned
+[US-02](https://github.com/00Hackman/BIT329-22-AgileG22/issues/10) (`Todo`); **BC/ITS/24/264** merged
+[PR #23](https://github.com/00Hackman/BIT329-22-AgileG22/pull/23) and remains on
+[US-10](https://github.com/00Hackman/BIT329-22-AgileG22/issues/18) (`In Progress`); and
+**BC/ITS/24/242** (`Tawia-Commit`) accepted and is assigned
+[US-03](https://github.com/00Hackman/BIT329-22-AgileG22/issues/11) (`Todo`). **BC/ITS/24/176**
+(`Nuellarh-dev`) was invited on 23 December 2026 (UTC) and has not yet accepted, so she holds no
+card until she does.
 
 Full detail in [docs/team.md](docs/team.md). **A Scrum Master has not yet been confirmed** — Rose
 Amponsah Awuah leads the group and is the proposed holder of the role, pending the other members.
@@ -50,8 +55,12 @@ This repository currently holds the **planning and flow-measurement** work:
 - [wip_check.py](wip_check.py) — counts cards against the charter's WIP limit and exits non-zero on a
   breach.
 - [docs/team.md](docs/team.md) — team, roles and open items.
+- [data/products.json](data/products.json) and [data/README.md](data/README.md) — product data source
+  merged via [PR #24](https://github.com/00Hackman/BIT329-22-AgileG22/pull/24) (US-01).
+- [index.html](index.html) and [styles.css](styles.css) — mobile-first responsive shell merged via
+  [PR #23](https://github.com/00Hackman/BIT329-22-AgileG22/pull/23) (US-10).
 
-The catalogue front end, the two executed sprints, the `v1.0` tag and the ifnotus.space
+The remaining catalogue features, the completed sprints, the `v1.0` tag and the ifnotus.space
 deployment are **not yet built**. Do not submit this repository as the complete take-home until
 those exist.
 
@@ -80,7 +89,6 @@ Per Part F of the brief, this section is the required acknowledgement.
 
 ## Known issues
 
-1. Scrum Master proposed but unconfirmed; BC/ITS/24/176 has not supplied a GitHub handle, and the register name for BC/ITS/24/264 has not been reconciled with the name that member uses.
-2. BC/ITS/24/242 (`Tawia-Commit`) has accepted the collaborator invitation and has write access.
-3. Flow metrics in Assignment 2 are measured over a compressed window on planning work, not a full week of build work. This is stated explicitly in the analysis rather than hidden.
-4. No product code exists yet, so no pull-request or review evidence exists yet.
+1. Scrum Master proposed but unconfirmed; BC/ITS/24/176 (`Nuellarh-dev`) has been invited but has not yet accepted, and the register name for BC/ITS/24/264 has not been reconciled with the name that member uses.
+2. Flow metrics in Assignment 2 are measured over a compressed window on planning work, not a full week of build work. This is stated explicitly in the analysis rather than hidden.
+3. Catalogue build is in progress (`data/products.json`, `index.html` and `styles.css` are merged via PR #24 and PR #23), but the interactive catalogue features, full sprint completion, `v1.0` tag and ifnotus.space deployment are still outstanding.
