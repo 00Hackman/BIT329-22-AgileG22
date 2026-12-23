@@ -10,7 +10,7 @@ GitHub does not permit parentheses in repository names, so the registered team n
 | Lord Hackman Asare Aboagye | BC/ITS/24/134 | Product Owner | `00Hackman` |
 | Ahinful — *full name to confirm* | BC/ITS/24/264 | Developer — *role to confirm* | [`root-YB`](https://github.com/root-YB) |
 | Emmanuel Tawiah | BC/ITS/24/242 | Developer — *role to confirm* | [`Tawia-Commit`](https://github.com/Tawia-Commit) |
-| Emmanuella Adomah | BC/ITS/24/176 | Developer — *role to confirm* | [`Nuellarh-dev`](https://github.com/Nuellarh-dev) |
+| Emmanuella Adomah | BC/ITS/24/176 | Developer | [`Nuellarh-dev`](https://github.com/Nuellarh-dev) |
 | Rose Amponsah Awuah | BC/ITS/24/031 | Team leader — proposed Scrum Master | [`Brainiegal`](https://github.com/Brainiegal) |
 
 Access: every member is added as a `write` collaborator on this repository, so each can push a
