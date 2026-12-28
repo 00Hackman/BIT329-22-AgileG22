@@ -358,3 +358,73 @@ img {
     }
 
 }
+
+/* =================================
+   PRODUCT DETAIL VIEW - US-03
+================================= */
+
+.product-details-section {
+    padding: 60px 0;
+    min-height: 65vh;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 10px 0;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.back-link:focus-visible {
+    outline: 3px solid #fbbf24;
+    outline-offset: 4px;
+}
+
+.product-details-card {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border: 1px solid #dbe2ea;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.product-details-card h1 {
+    margin-bottom: 25px;
+    color: #0b1f33;
+    font-size: 2rem;
+}
+
+.product-details-card p {
+    margin-bottom: 18px;
+    color: #374151;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.product-details-card p:nth-of-type(3) {
+    color: #0b1f33;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    .product-details-section {
+        padding: 35px 0;
+    }
+
+    .product-details-card {
+        padding: 25px 20px;
+    }
+
+    .product-details-card h1 {
+        font-size: 1.6rem;
+    }
+}
